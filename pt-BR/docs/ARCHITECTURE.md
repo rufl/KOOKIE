@@ -79,9 +79,9 @@ responsável pela semântica de câmera/projeção, staging limitado, seleção 
 material/passe e ordenação de renderização; ele nunca faz parse nem composição
 de SPIR-V no runtime.
 
-A pinagem ativa do Kof4j `0.7.2` é o release oficial
-`kof-0.7.2-linux-x86_64`, no commit de fonte
-`ae76df622ed03d02aa979d16a4686f7612965c0a`. O
+A pinagem ativa do Kof4j `0.8.1` é o release oficial
+`kof-0.8.1-linux-x86_64`, no commit de fonte
+`f6ad68406790403a0e97566116ded0ab01d868bb`. O
 `scripts/verify_simd_dispatch.sh` qualifica o caminho síncrono e limitado de
 producer/copy-back `Buffer(U8)` em JVM e native x86-64; o suporte cross continua
 sem qualificação. O caminho selecionado `GPU_SCENE_VERTEX_V1` é um batch de
