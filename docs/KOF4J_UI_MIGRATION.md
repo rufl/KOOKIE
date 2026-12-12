@@ -27,9 +27,9 @@ renderer.
 ## Measured Kof 0.6.6 ABI boundary (historical)
 
 The active KOOKIE source pin is Kof4j
-[`ae76df622ed03d02aa979d16a4686f7612965c0a`](https://github.com/KofLang/Kof4j/tree/ae76df622ed03d02aa979d16a4686f7612965c0a) (`0.7.2`).
+[`fa8370d438e9d3716b334fa1dc7e8fd2c3d2d956`](https://github.com/KofLang/Kof4j/tree/fa8370d438e9d3716b334fa1dc7e8fd2c3d2d956) (`0.8.1`).
 The measurements and source links below are historical Kof `0.6.6` evidence.
-The active `0.7.2` Buffer SIMD qualification was rerun and passed on JVM and
+The active `0.8.1` Buffer SIMD qualification was rerun and passed on JVM and
 native x86-64; see [the native-boundary qualification](KOF_NATIVE_BOUNDARY_PLAN.md#p1--batch-abi-qualification).
 
 The pinned implementation and the latest upstream documentation are not
